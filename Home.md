@@ -1,0 +1,1 @@
+Este é um projeto referência em JSF, para início rápido de projetos JSF
